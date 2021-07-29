@@ -81,6 +81,8 @@ _Нужен только для PlayerRandomStateCalculator<W>_
 ### Интерфейс "IDrawer"
 1. void Draw(WorldState state, int iteration) - Рисование состояния
 
+***
+
 ## Общая инструкция
 1. Создать проект «Библиотека классов» и подключить библиотеку ProbAstimator.dll.
 2. Реализовать класс WorldState.
