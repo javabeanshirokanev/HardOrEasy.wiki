@@ -23,7 +23,7 @@
 
 **StateLoader**
 
-
+**IStateCalculator**
 
 ### Класс "WorldState"
 _Состояние игры_
